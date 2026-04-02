@@ -1,0 +1,7 @@
+Infrastructer as code for JAMF pro (Mac OS) 
+Policy 
+Configuration profiles 
+Packaging 
+Scripting 
+Inventory 
+
